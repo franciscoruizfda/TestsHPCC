@@ -1,6 +1,6 @@
 # TestsHPCC
 
-Exámenes de práctica con corrección inmediata: 41 tests y 823 preguntas sobre Calveiro, Basualdo, Galasso, Bianchi y el Cuaderno Nº 5 de HPCC.
+Exámenes de práctica con corrección inmediata: 42 tests y 855 preguntas sobre Calveiro, Basualdo, Galasso, Laclau, Bianchi y el Cuaderno Nº 5 de HPCC.
 
 Página: https://franciscoruizfda.github.io/TestsHPCC/
 
